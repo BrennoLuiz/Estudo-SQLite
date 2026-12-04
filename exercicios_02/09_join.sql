@@ -1,0 +1,2 @@
+-- Dos clientes que começaram SQL no primeiro dia, 
+-- quantos chegaram ao 5o dia?
